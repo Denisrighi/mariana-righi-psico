@@ -1,26 +1,83 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Paleta principal */
+  --color-background: #FAFAF7;
+  --color-foreground: #1C1A14;
+
+  /* Branco */
+  --color-white: #FFFFFF;
+  --color-white-warm: #FAFAF7;
+  --color-white-soft: #F5F3EC;
+
+  /* Ouro Envelhecido */
+  --color-gold-50: #FBF7E8;
+  --color-gold-100: #F5EDCA;
+  --color-gold-200: #EDD98A;
+  --color-gold-300: #D4AF37;
+  --color-gold-400: #C49A1E;
+  --color-gold-500: #B8860B;
+  --color-gold-600: #9A6F08;
+  --color-gold-700: #7A5406;
+  --color-gold-800: #5C3D04;
+  --color-gold-900: #3D2803;
+
+  /* Neutros quentes */
+  --color-neutral-50: #F8F6F0;
+  --color-neutral-100: #EDE9DC;
+  --color-neutral-200: #D9D2BC;
+  --color-neutral-300: #C0B594;
+  --color-neutral-400: #A0906A;
+  --color-neutral-500: #7A6A4A;
+  --color-neutral-600: #5C4E34;
+  --color-neutral-700: #3D3320;
+  --color-neutral-800: #2A2214;
+  --color-neutral-900: #1C1A14;
+
+  /* Tipografia */
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --background: #FAFAF7;
+  --foreground: #1C1A14;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F3EC;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8860B;
+}
+
+/* Seleção de texto */
+::selection {
+  background-color: #F5EDCA;
+  color: #1C1A14;
 }
